@@ -1,0 +1,11 @@
+{
+  "name": "ZTQ-15 (Type 15)",
+  "type": "light",
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "modernmbt/flags/chinaround",
+  "cardImage": "modernmbt/cards/ztq-15",
+  "order": 42,
+  "introduced": 2018,
+  "summary": "China's light tank for the mountains of Tibet and the jungles of the south, at about 33–36 tonnes with a stabilised 105 mm gun and a 1,000 hp diesel. It is exported as the VT-5, and Bangladesh has bought it."
+}

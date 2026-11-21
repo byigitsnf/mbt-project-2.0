@@ -2,8 +2,26 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import Img from '../components/Img.jsx';
 import TankCard from '../components/TankCard.jsx';
-import { countries, countriesOf, periodOf, periods, profiles, tanks } from '../lib/content.js';
+import {
+  TANK_TYPES,
+  countries,
+  countriesOf,
+  getTankType,
+  periodOf,
+  periods,
+  profiles,
+  tanks,
+  typeOf,
+} from '../lib/content.js';
 import { usePage } from '../lib/usePage.js';
+import { ERAS } from '../data/eras.js';
+
+const modernEra = ERAS.find((e) => e.id === 'modern');
+
+// Tank classes that have at least one tank, with their counts, for the class switcher.
+const classes = TANK_TYPES.map((type) => ({ type, count: tanks.filter((t) => typeOf(t) === type.id).length })).filter(
+  (c) => c.count > 0,
+);
 
 export default function Home() {
   usePage(
@@ -11,10 +29,12 @@ export default function Home() {
     'A modern guide to the main battle tanks in service today: design, armament, protection, variants and history.',
   );
 
-  // Filters live in the URL (?q=leo&country=Germany) so results can be shared and survive "back".
+  // Filters live in the URL (?type=light&q=leo&country=Germany) so results can be shared and survive "back".
+  // Without ?type the page shows main battle tanks.
   const [params, setParams] = useSearchParams();
   const q = params.get('q') ?? '';
   const country = params.get('country') ?? '';
+  const type = getTankType(params.get('type'));
 
   const update = (key, value) => {
     const next = new URLSearchParams(params);
@@ -23,10 +43,21 @@ export default function Home() {
     setParams(next, { replace: true, preventScrollReset: true });
   };
 
+  // Link to another class, keeping the search and country filters.
+  const typeSearch = (id) => {
+    const next = new URLSearchParams(params);
+    if (id === TANK_TYPES[0].id) next.delete('type');
+    else next.set('type', id);
+    const s = next.toString();
+    return s ? `?${s}` : '';
+  };
+
+  const ofType = useMemo(() => tanks.filter((t) => typeOf(t) === type.id), [type.id]);
+
   const visible = useMemo(() => {
     const term = q.trim().toLowerCase();
-    return tanks.filter((t) => (!term || t.name.toLowerCase().includes(term)) && (!country || countriesOf(t).includes(country)));
-  }, [q, country]);
+    return ofType.filter((t) => (!term || t.name.toLowerCase().includes(term)) && (!country || countriesOf(t).includes(country)));
+  }, [ofType, q, country]);
 
   // Split the visible tanks into periods, oldest first, each sorted by year; empty periods are hidden.
   const groups = useMemo(
@@ -44,9 +75,12 @@ export default function Home() {
   const [status, setStatus] = useState('');
   useEffect(() => {
     if (!q && !country) return setStatus('');
-    const id = setTimeout(() => setStatus(`Showing ${visible.length} of ${tanks.length} tanks`), 400);
+    const id = setTimeout(
+      () => setStatus(`Showing ${visible.length} of ${ofType.length} ${type.label.toLowerCase()}`),
+      400,
+    );
     return () => clearTimeout(id);
-  }, [visible.length, q, country]);
+  }, [visible.length, ofType.length, type.label, q, country]);
 
   return (
     <>
@@ -58,7 +92,7 @@ export default function Home() {
             Main battle tanks of the world
           </h1>
           <p className="lead">
-            Explore {tanks.length} modern main battle tanks from {countries.length} countries: how they are armed and
+            Explore {tanks.length} modern tanks from {countries.length} countries: how they are armed and
             protected, how they evolved, and what sets each one apart.
           </p>
           <div className="hero__actions">
@@ -88,10 +122,38 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="classes" aria-labelledby="classes-title">
+        <div className="container">
+          <h2 id="classes-title" className="classes__title">
+            Tank classes
+          </h2>
+          <ul className="classes__list" role="list">
+            {classes.map(({ type: c, count }) => (
+              <li key={c.id}>
+                <Link
+                  to={{ search: typeSearch(c.id) }}
+                  preventScrollReset
+                  replace
+                  className="class-link"
+                  aria-current={c.id === type.id ? 'true' : undefined}
+                >
+                  <span className="class-link__name">{c.label}</span>
+                  <span className="class-link__count">
+                    {count} {count === 1 ? 'tank' : 'tanks'}
+                  </span>
+                  <span className="class-link__desc">{c.description}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <section id="tanks" className="section container" aria-labelledby="tanks-title">
         <div className="section-head">
           <div>
-            <h2 id="tanks-title">The tanks</h2>
+            <h2 id="tanks-title">{type.label}</h2>
+            {modernEra.summary && <p className="section-head__intro">{modernEra.summary}</p>}
             <p className="section-head__sub">Grouped by the year each tank entered service.</p>
           </div>
 
@@ -149,8 +211,12 @@ export default function Home() {
           ))
         ) : (
           <div className="empty">
-            <p>No tanks match your search.</p>
-            <button type="button" className="button ghost" onClick={() => setParams({}, { replace: true, preventScrollReset: true })}>
+            <p>No {type.label.toLowerCase()} match your search.</p>
+            <button
+              type="button"
+              className="button ghost"
+              onClick={() => setParams(params.has('type') ? { type: type.id } : {}, { replace: true, preventScrollReset: true })}
+            >
               Clear filters
             </button>
           </div>

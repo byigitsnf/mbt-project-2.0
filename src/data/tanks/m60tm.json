@@ -1,0 +1,10 @@
+{
+  "name": "M60TM",
+  "country": "Turkey",
+  "countryCode": "TR",
+  "flag": "modernmbt/flags/turkeyround",
+  "cardImage": "modernmbt/cards/m60tm",
+  "order": 37,
+  "introduced": 2020,
+  "summary": "Turkey's M60T tanks upgraded under the Fırat programme after Operation Euphrates Shield, with extra reactive armour, a remote weapon station, laser warning and, on some tanks, Aselsan's Pulat active protection system. The conversion of 169 tanks was reported complete in 2020."
+}

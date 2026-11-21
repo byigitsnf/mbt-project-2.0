@@ -1,0 +1,10 @@
+{
+  "name": "MBT-2000",
+  "country": "China",
+  "countryCode": "CN",
+  "flag": "modernmbt/flags/chinaround",
+  "cardImage": "modernmbt/cards/mbt2000",
+  "order": 33,
+  "introduced": 2001,
+  "summary": "Norinco's export tank, developed together with Pakistan, with a 125 mm gun and autoloader and modular armour. Pakistan builds it as the Al-Khalid, while Bangladesh and Myanmar bought it directly from China."
+}

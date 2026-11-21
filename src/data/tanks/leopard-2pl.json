@@ -1,0 +1,10 @@
+{
+  "name": "Leopard 2PL",
+  "country": "Poland",
+  "countryCode": "PL",
+  "flag": "modernmbt/flags/polandround",
+  "cardImage": "modernmbt/cards/leopard2pl",
+  "order": 36,
+  "introduced": 2020,
+  "summary": "Poland's Leopard 2A4 tanks rebuilt by Bumar-Łabędy with Rheinmetall, with add-on armour on the turret, a gun modified for newer ammunition, electric turret drives and Polish KLW-1 Asteria thermal sights. The first tanks were handed over in 2020."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "M10 Booker",
+  "type": "light",
+  "country": "USA",
+  "countryCode": "US",
+  "flag": "modernmbt/flags/usaround",
+  "cardImage": "modernmbt/cards/m10-booker",
+  "order": 41,
+  "introduced": 2024,
+  "summary": "General Dynamics' tracked support vehicle for US infantry divisions, with a hand-loaded 105 mm gun and a crew of four. At about 42 tonnes it proved too heavy for airborne units, and the Army cancelled it in 2025 after 26 had been delivered."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Sabrah",
+  "type": "light",
+  "country": "Israel",
+  "countryCode": "IL",
+  "flag": "modernmbt/flags/israelround",
+  "cardImage": "modernmbt/cards/sabrah",
+  "order": 44,
+  "introduced": 2024,
+  "summary": "Elbit Systems' light tank, an ASCOD 2 tracked hull with a 105 mm gun in an electric turret. The Philippine Army is its first user and formally took its first tanks into service in 2024."
+}

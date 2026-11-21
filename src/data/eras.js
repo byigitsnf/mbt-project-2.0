@@ -76,6 +76,8 @@ export const ERAS = [
     name: 'Modern Era',
     years: '1991–today',
     wip: false,
+    summary:
+      'After the Cold War ended in 1991, armies kept fewer tanks but made each one count: composite armour, thermal sights and digital fire control became standard, and proven designs were upgraded again and again rather than replaced.',
   },
 ];
 

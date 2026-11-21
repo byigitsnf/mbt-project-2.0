@@ -1,0 +1,10 @@
+{
+  "name": "K1A2",
+  "country": "South Korea",
+  "countryCode": "KR",
+  "flag": "modernmbt/flags/korearound",
+  "cardImage": "modernmbt/cards/k1a2",
+  "order": 35,
+  "introduced": 2014,
+  "summary": "An upgrade of South Korea's 120 mm-armed K1A1 by Hyundai Rotem, adding a digital battle management system and friend-or-foe identification. Around 480 tanks were converted, with the last delivered in 2024."
+}

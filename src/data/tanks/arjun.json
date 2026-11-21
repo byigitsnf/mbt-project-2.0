@@ -1,0 +1,10 @@
+{
+  "name": "Arjun",
+  "country": "India",
+  "countryCode": "IN",
+  "flag": "modernmbt/flags/indiaround",
+  "cardImage": "modernmbt/cards/arjun",
+  "order": 32,
+  "introduced": 2004,
+  "summary": "India's first home-designed tank, developed by the DRDO's Combat Vehicles Research and Development Establishment, with a rifled 120 mm gun, Kanchan composite armour and a 1,400 hp MTU diesel engine. The heavier Arjun Mk 1A followed with dozens of improvements."
+}

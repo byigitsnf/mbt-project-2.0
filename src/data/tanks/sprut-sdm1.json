@@ -1,0 +1,11 @@
+{
+  "name": "2S25M Sprut-SDM1",
+  "type": "light",
+  "country": "Russia",
+  "countryCode": "RU",
+  "flag": "modernmbt/flags/russiaround1",
+  "cardImage": "modernmbt/cards/sprut-sdm1",
+  "order": 43,
+  "introduced": 2023,
+  "summary": "An amphibious, air-droppable vehicle for Russia's airborne troops with the same 125 mm gun as a main battle tank on a stretched BMD-4M chassis. Russia calls it a self-propelled anti-tank gun; it entered series production in 2023."
+}

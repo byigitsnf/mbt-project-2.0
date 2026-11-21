@@ -1,0 +1,10 @@
+{
+  "name": "Al-Khalid",
+  "country": "Pakistan",
+  "countryCode": "PK",
+  "flag": "modernmbt/flags/pakistanround",
+  "cardImage": "modernmbt/cards/alkhalid",
+  "order": 34,
+  "introduced": 2001,
+  "summary": "Pakistan's version of the MBT-2000, built by Heavy Industries Taxila with a 125 mm gun and autoloader and a 1,200 hp Ukrainian 6TD-2 diesel engine. The later Al-Khalid I improved its armour and fire control."
+}

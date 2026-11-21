@@ -1,0 +1,12 @@
+{
+  "name": "Kaplan MT (Harimau)",
+  "country": "Turkey / Indonesia",
+  "countries": ["Turkey", "Indonesia"],
+  "countryCode": "TR-ID",
+  "type": "medium",
+  "flag": "modernmbt/flags/turkeyindonesiaround",
+  "cardImage": "modernmbt/cards/kaplanmt",
+  "order": 39,
+  "introduced": 2024,
+  "summary": "A medium tank developed jointly by Turkey's FNSS and Indonesia's PT Pindad, with a 105 mm gun in a Cockerill turret on a lighter tracked hull. Indonesia, where it is called the Harimau, took its first tanks into service in 2024."
+}

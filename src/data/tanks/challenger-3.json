@@ -1,0 +1,10 @@
+{
+  "name": "Challenger 3",
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "flag": "modernmbt/flags/ukround2",
+  "cardImage": "modernmbt/cards/challenger3",
+  "order": 40,
+  "introduced": 2027,
+  "summary": "148 Challenger 2 tanks rebuilt by Rheinmetall BAE Systems Land with a new turret, a 120 mm L55A1 smoothbore gun that fires standard NATO ammunition, new armour and the Trophy active protection system. The first squadron is due in 2027."
+}

@@ -10,6 +10,36 @@ export const tanks = Object.entries(tankModules)
   .map(([p, data]) => ({ id: idFromPath(p), ...data }))
   .sort((a, b) => a.order - b.order);
 
+/**
+ * Tank classes. A tank's `type` field picks one; tanks without it are main battle tanks.
+ * `tag` is the label on the card photo, `label` and `description` head the class section on the home page.
+ */
+export const TANK_TYPES = [
+  {
+    id: 'mbt',
+    label: 'Main battle tanks',
+    tag: 'MBT',
+    description: 'The heavily armoured backbone of modern armies, built around a large gun to fight other tanks.',
+  },
+  {
+    id: 'light',
+    label: 'Light tanks',
+    tag: 'Light tank',
+    description: 'Lighter and easier to move by air, with smaller guns: made for paratroopers, mountains, jungles and infantry support.',
+  },
+  {
+    id: 'medium',
+    label: 'Medium tanks',
+    tag: 'Medium tank',
+    description: 'A middle ground that carries much of a main battle tank’s firepower at around half its weight.',
+  },
+];
+
+export const typeOf = (tank) => tank.type ?? 'mbt';
+
+/** The class with this id, or main battle tanks for an unknown or missing id. */
+export const getTankType = (id) => TANK_TYPES.find((t) => t.id === id) ?? TANK_TYPES[0];
+
 /** A tank has a full profile page when it has content blocks. */
 export const hasProfile = (tank) => Boolean(tank.blocks?.length);
 

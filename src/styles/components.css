@@ -121,6 +121,20 @@
     repeating-linear-gradient(-45deg, transparent 0 14px, color-mix(in srgb, var(--text) 4%, transparent) 14px 28px),
     var(--surface-2);
 }
+/* Class tag ("MBT", "Light tank", "Medium tank") on the card photo. */
+.card__type {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 1;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgb(15 17 12 / 0.78);
+  color: #f2f3ec;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
 .card__placeholder svg {
   opacity: 0.5;
 }

@@ -1,15 +1,19 @@
 import { Link } from 'react-router-dom';
 import Img from './Img.jsx';
-import { hasProfile } from '../lib/content.js';
+import images from '../data/images.json';
+import { getTankType, hasProfile, typeOf } from '../lib/content.js';
 
 export default function TankCard({ tank }) {
   const { id, name, country, summary, cardImage, flag, introduced } = tank;
   const linked = hasProfile(tank);
+  const type = getTankType(typeOf(tank));
 
   return (
     <article className="card">
       <div className="card__media">
-        {cardImage ? (
+        <span className={`card__type card__type--${type.id}`}>{type.tag}</span>
+        {/* The placeholder also covers a cardImage whose photo is not in source-images/ yet. */}
+        {cardImage && images[cardImage] ? (
           <Img src={cardImage} alt="" sizes="(min-width: 1200px) 380px, (min-width: 700px) 45vw, calc(100vw - 32px)" />
         ) : (
           <div className="card__placeholder">

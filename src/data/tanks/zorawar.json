@@ -1,0 +1,11 @@
+{
+  "name": "Zorawar",
+  "type": "light",
+  "country": "India",
+  "countryCode": "IN",
+  "flag": "modernmbt/flags/indiaround",
+  "cardImage": "modernmbt/cards/zorawar",
+  "order": 45,
+  "introduced": 2027,
+  "summary": "India's 25-tonne light tank for the high-altitude border with China, developed by the DRDO with Larsen & Toubro, with a 105 mm Cockerill gun and a Cummins diesel. The Army plans to induct it from 2027."
+}

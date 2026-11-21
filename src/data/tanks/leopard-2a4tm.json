@@ -1,0 +1,10 @@
+{
+  "name": "Leopard 2A4TM",
+  "country": "Turkey",
+  "countryCode": "TR",
+  "flag": "modernmbt/flags/turkeyround",
+  "cardImage": "modernmbt/cards/leopard2a4tm",
+  "order": 38,
+  "introduced": 2024,
+  "summary": "Turkey's programme to modernise its Leopard 2A4 fleet with Turkish fire control, sights and protection, including Aselsan's AKKOR active protection system. An initial 84 tanks are planned, with the rest of the fleet to follow."
+}
