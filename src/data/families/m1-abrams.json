@@ -1,0 +1,24 @@
+{
+  "name": "M1 Abrams",
+  "country": "USA",
+  "flag": "modernmbt/flags/usaround",
+  "heroImage": "modernmbt/cards/m1a2-sep-v3",
+  "firstService": 1980,
+  "maker": "General Dynamics Land Systems",
+  "summary": "The main battle tank of the US Army and Marine Corps since 1980. Every variant on this page uses the same 120 mm gun, a four-man crew and a 1,500 hp gas turbine engine.",
+  "description": [
+    "The M1 Abrams was developed by Chrysler Defense in the 1970s and entered US Army service in 1980. It stood out for its gas turbine engine instead of a diesel, and for composite armour that was later strengthened with depleted uranium. From the M1A1 onwards it carries a 120 mm smoothbore gun built under licence from Rheinmetall.",
+    "Since the early 1990s no new hulls have been built for the US Army: older tanks are taken apart at the Lima plant in Ohio and rebuilt to the latest standard. The M1A2 and its System Enhancement Packages (SEP) added digital systems, better sights and more armour step by step. The variants below run from the oldest to the newest; the next generation, the M1E3, is in prototype testing."
+  ],
+  "notes": "Armour and penetration figures for modern tanks are classified. The values here are published estimates and are meant for comparison only. Fleet sizes change as tanks are rebuilt, sold or lost, and sources often disagree, so treat them as approximate.",
+  "sources": [
+    { "label": "M1 Abrams – Wikipedia (technical data, variants and operators)", "url": "https://en.wikipedia.org/wiki/M1_Abrams" },
+    { "label": "The Army's M-1E3 Abrams Tank Modernization Program – Congressional Research Service", "url": "https://www.everycrsreport.com/reports/IF12495.html" },
+    { "label": "Poland completes delivery of 250 Abrams M1A2 SEPv3 tanks – The Defense Post", "url": "https://thedefensepost.com/2026/12/01/poland-completes-abrams-delivery/amp/" },
+    { "label": "Taiwan receives final batch of M1A2T Abrams tanks – Janes", "url": "https://www.janes.com/defence-intelligence-insights/defence-news/land/taiwan-receives-final-batch-of-m1a2t-abrams-tanks" },
+    { "label": "M1A2 Abrams tank – Australian Army", "url": "https://www.army.gov.au/equipment/vehicles-and-surveillance/m1a2-abrams-tank" },
+    { "label": "M1A2S Saudi tank program – GlobalSecurity.org", "url": "https://www.globalsecurity.org/military/systems/ground/m1a2s.htm" },
+    { "label": "Kuwait to keep legacy M1A2 tanks in service – Janes", "url": "https://www.janes.com/osint-insights/defence-news/defence/kuwait-to-keep-legacy-m1a2-tanks-in-service" },
+    { "label": "Modernization of Romanian tank forces – Army Recognition", "url": "https://armyrecognition.com/news/army-news/army-news-2024/modernization-of-romanian-tank-forces-from-soviet-t-55-to-american-abrams-m1a2-sepv3" }
+  ]
+}

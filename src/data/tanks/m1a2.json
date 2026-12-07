@@ -11,5 +11,43 @@
     "author": "Staff Sgt. Aaron Allmon, U.S. Department of Defense",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:U.S._Army_M1A2_Abrams_at_Tal_Afar.jpg"
+  },
+  "family": "m1-abrams",
+  "profile": {
+    "description": "The M1A2 was the first digital Abrams. It gave the commander a separate thermal viewer (the CITV) to search for the next target while the gunner engaged the current one, and it added a battle management system that shared positions between tanks. It entered US Army service in 1992. The Army later rebuilt its M1A2s to the SEP standard, so today the original version is mainly found in the Middle East.",
+    "gun": "M256 120 mm L/44 smoothbore gun (Rheinmetall design built under licence), 42 rounds",
+    "ammunition": [
+      "APFSDS kinetic rounds: M829A1, M829A2 (depleted uranium)",
+      "M830 HEAT and M830A1 MPAT multi-purpose rounds",
+      "M1028 canister round against infantry"
+    ],
+    "penetration": "About 570–600 mm of steel armour (RHA) at 2,000 m with the M829A1 round, about 650–700 mm with the M829A2. Estimate, no official figure.",
+    "secondary": [
+      "12.7 mm M2HB machine gun at the commander’s station",
+      "7.62 mm M240 coaxial machine gun",
+      "7.62 mm M240 machine gun at the loader’s hatch",
+      "Smoke grenade launchers"
+    ],
+    "armour": "Composite armour with depleted uranium inserts in the turret front (“heavy armour”). Estimated at about 880–940 mm RHA-equivalent on the turret front and about 560–600 mm on the hull front against kinetic rounds.",
+    "engine": "Honeywell AGT1500 gas turbine, 1,500 hp (1,120 kW); top speed about 67 km/h (governed); combat weight about 62 t",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "in-service",
+    "operators": [
+      {
+        "country": "Saudi Arabia",
+        "count": "373+",
+        "note": "Rebuilt to the M1A2S standard; sources give 373 to almost 600 tanks, some lost in Yemen"
+      },
+      {
+        "country": "Kuwait",
+        "count": "218",
+        "note": "Being rebuilt as M1A2K; some original M1A2s stay in service"
+      },
+      {
+        "country": "United States",
+        "count": "0",
+        "note": "All US M1A2s were rebuilt as SEP versions"
+      }
+    ]
   }
 }

@@ -6,5 +6,30 @@
   "cardImage": "modernmbt/cards/strv-122b",
   "order": 23,
   "introduced": 2002,
-  "summary": "A small batch of Swedish Strv 122 tanks rebuilt with improved protection against mines and roadside bombs for international missions."
+  "summary": "A small batch of Swedish Strv 122 tanks rebuilt with improved protection against mines and roadside bombs for international missions.",
+  "family": "leopard-2",
+  "profile": {
+    "description": "In 2002 Sweden rebuilt ten Strv 122A tanks with better protection against mines, for peacekeeping and international missions. Four more were later converted to the Strv 122B Int. version, with NATO-compatible radios and Barracuda camouflage nets that reduce heat build-up in hot climates.",
+    "gun": "12 cm kan strv 122: the Rheinmetall Rh-120 L/44 120 mm smoothbore gun, 42 rounds",
+    "ammunition": [
+      "Standard NATO 120 mm APFSDS kinetic rounds",
+      "Multi-purpose HEAT rounds"
+    ],
+    "penetration": "About 560 mm of steel armour (RHA) at 2,000 m with the DM43 round; newer rounds such as DM53 go further. Estimate, no official figure.",
+    "secondary": [
+      "2 × 7.62 mm Ksp m/94 machine guns, 4,750 rounds",
+      "8 GALIX smoke grenade launchers"
+    ],
+    "armour": "Strv 122A armour plus improved protection against mines under the hull.",
+    "engine": "MTU MB 873 Ka-501 V12 twin-turbo diesel, 1,500 PS (1,100 kW); top speed about 68 km/h",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "in-service",
+    "operators": [
+      {
+        "country": "Sweden",
+        "count": "About 10",
+        "note": "Converted in 2002; counted in Sweden’s Strv 122 fleet"
+      }
+    ]
+  }
 }

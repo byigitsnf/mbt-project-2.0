@@ -6,5 +6,35 @@
   "introduced": 1997,
   "summary": "Sweden's version of the Leopard 2A5, with extra armour on the hull and turret roof and a Swedish command and control system.",
   "flag": "modernmbt/flags/swedenround",
-  "cardImage": "modernmbt/cards/strv122"
+  "cardImage": "modernmbt/cards/strv122",
+  "family": "leopard-2",
+  "profile": {
+    "description": "Sweden chose the Leopard 2 Improved over the M1A2 Abrams and the Leclerc in 1994 and built 120 tanks as the Stridsvagn 122, 91 of them in Sweden. It matches the 2A5 but carries heavier armour on the turret roof and hull front, thicker crew hatches, French GALIX smoke launchers and a Swedish command and control system. Sweden is now rebuilding its fleet to the Strv 123A standard.",
+    "gun": "12 cm kan strv 122: the Rheinmetall Rh-120 L/44 120 mm smoothbore gun, 42 rounds",
+    "ammunition": [
+      "Standard NATO 120 mm APFSDS kinetic rounds",
+      "Multi-purpose HEAT rounds"
+    ],
+    "penetration": "About 560 mm of steel armour (RHA) at 2,000 m with the DM43 round; newer rounds such as DM53 go further. Estimate, no official figure.",
+    "secondary": [
+      "2 × 7.62 mm Ksp m/94 machine guns, 4,750 rounds",
+      "8 GALIX smoke grenade launchers"
+    ],
+    "armour": "Leopard 2A5 armour plus heavier protection on the turret roof and hull front, aimed at man-portable anti-tank weapons. Published estimates are at least those of the 2A5.",
+    "engine": "MTU MB 873 Ka-501 V12 twin-turbo diesel, 1,500 PS (1,100 kW); top speed about 68 km/h; 62.5 t combat weight",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "in-service",
+    "operators": [
+      {
+        "country": "Sweden",
+        "count": "110",
+        "note": "All Strv 122 versions; being upgraded to Strv 123A"
+      },
+      {
+        "country": "Ukraine",
+        "count": "10",
+        "note": "Donated by Sweden in 2023; some lost in combat"
+      }
+    ]
+  }
 }

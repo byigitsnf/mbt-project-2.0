@@ -11,5 +11,34 @@
     "author": "Staff Sgt. Christopher McCullough, U.S. National Guard",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:M1A2_Abrams,_August_14,_2014.JPG"
+  },
+  "family": "m1-abrams",
+  "profile": {
+    "description": "The first System Enhancement Package brought second-generation FLIR thermal sights, colour digital map displays, a faster computer and a thermal management system that cools the crew and electronics. Its turret armour was improved with newer depleted uranium inserts. The SEP entered service around 2000–2001 and was the US Army’s standard tank for most of the 2000s, but almost all of them have since been rebuilt as SEP v2 or v3.",
+    "gun": "M256 120 mm L/44 smoothbore gun (Rheinmetall design built under licence), 42 rounds",
+    "ammunition": [
+      "APFSDS kinetic rounds: M829A2, M829A3 (depleted uranium)",
+      "M830A1 MPAT multi-purpose round",
+      "M1028 canister round against infantry",
+      "M908 obstacle-reduction round"
+    ],
+    "penetration": "About 750 mm of steel armour (RHA) at 2,000 m with the M829A3 round. Estimate, no official figure.",
+    "secondary": [
+      "12.7 mm M2HB machine gun at the commander’s station",
+      "7.62 mm M240 coaxial machine gun",
+      "7.62 mm M240 machine gun at the loader’s hatch",
+      "Smoke grenade launchers"
+    ],
+    "armour": "M1A2 armour with third-generation depleted uranium inserts in the turret. Estimated at about 940–960 mm RHA-equivalent on the turret front and about 560–600 mm on the hull front against kinetic rounds. Can be fitted with the TUSK urban survival kit (side reactive armour, gun shields).",
+    "engine": "Honeywell AGT1500 gas turbine, 1,500 hp (1,120 kW); top speed about 67 km/h (governed); combat weight about 63 t",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "retired",
+    "operators": [
+      {
+        "country": "United States",
+        "count": "0",
+        "note": "Rebuilt as SEP v2 and SEP v3; the version is no longer in front-line use"
+      }
+    ]
   }
 }

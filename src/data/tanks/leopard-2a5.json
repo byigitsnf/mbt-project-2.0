@@ -6,5 +6,36 @@
   "introduced": 1995,
   "summary": "The Leopard 2A5 added the wedge-shaped armour on the turret front and improved fire control. It entered German service in 1995.",
   "flag": "modernmbt/flags/germanyround",
-  "cardImage": "modernmbt/cards/leopard"
+  "cardImage": "modernmbt/cards/leopard",
+  "family": "leopard-2",
+  "profile": {
+    "description": "The 2A5 was the first big upgrade after the Cold War. It grew out of the Leopard 2 Improved prototypes and is easy to spot by the arrowhead armour on the turret front. Inside, hydraulic turret drives were replaced with electric ones, the commander got an independent thermal sight and the gun mount was strengthened for the later L/55 gun. The first tanks reached Panzerbataillon 33 in December 1995.",
+    "gun": "Rheinmetall Rh-120 L/44 120 mm smoothbore gun, 42 rounds",
+    "ammunition": [
+      "APFSDS kinetic rounds: DM33, DM43, DM53",
+      "DM12 HEAT-MP multi-purpose round"
+    ],
+    "penetration": "About 560 mm of steel armour (RHA) at 2,000 m with the DM43 round; newer rounds such as DM53 go further. Estimate, no official figure.",
+    "secondary": [
+      "7.62 mm MG3 coaxial machine gun",
+      "7.62 mm MG3 machine gun at the loader’s hatch",
+      "16 × 76 mm smoke grenade launchers"
+    ],
+    "armour": "Wedge-shaped add-on modules on the turret front, improved turret armour inserts and a spall liner inside. Estimated at 920–940 mm RHA-equivalent on the turret front and about 620 mm on the hull front against kinetic rounds.",
+    "engine": "MTU MB 873 Ka-501 V12 twin-turbo diesel, 1,500 PS (1,100 kW); top speed about 68 km/h; 59.5 t combat weight",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "in-service",
+    "operators": [
+      {
+        "country": "Poland",
+        "count": "105",
+        "note": "Bought from Germany in 2013"
+      },
+      {
+        "country": "Germany",
+        "count": "19",
+        "note": "Most German 2A5s were upgraded to 2A6"
+      }
+    ]
+  }
 }

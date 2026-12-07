@@ -12,5 +12,62 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Leopard_2A6_Klietz_2018.jpg"
+  },
+  "family": "leopard-2",
+  "profile": {
+    "description": "The 2A6 is a 2A5 rearmed with the 55-calibre version of the Rheinmetall gun. The barrel is 1.3 m longer, which raises muzzle velocity and lets the tank make full use of the DM53 round. Germany converted 225 tanks to this standard, and ex-Dutch 2A6s went on to Finland, Portugal and Canada. The 2A6M adds a mine protection plate under the hull.",
+    "gun": "Rheinmetall Rh-120 L/55 120 mm smoothbore gun, longer barrel for higher muzzle velocity",
+    "ammunition": [
+      "APFSDS kinetic rounds: DM53, DM63",
+      "DM12 HEAT-MP multi-purpose round",
+      "DM11 programmable high-explosive round (upgraded tanks)"
+    ],
+    "penetration": "Up to about 750 mm of steel armour (RHA) at 2,000 m with the DM53 round. Estimate, no official figure.",
+    "secondary": [
+      "7.62 mm MG3 or FN MAG coaxial machine gun",
+      "7.62 mm machine gun at the loader’s hatch",
+      "16 × 76 mm smoke grenade launchers"
+    ],
+    "armour": "Wedge-shaped add-on modules on the turret front, improved turret armour inserts and a spall liner inside. Estimated at 920–940 mm RHA-equivalent on the turret front and about 620 mm on the hull front against kinetic rounds. The 2A6M adds a belly plate against mines and roadside bombs.",
+    "engine": "MTU MB 873 Ka-501 V12 twin-turbo diesel, 1,500 PS (1,100 kW); top speed about 68 km/h; 59.9 t combat weight (2A6M: 62.5 t)",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "in-service",
+    "operators": [
+      {
+        "country": "Germany",
+        "count": "172",
+        "note": "Including 2A6M and A3 versions"
+      },
+      {
+        "country": "Greece",
+        "count": "170",
+        "note": "Leopard 2A6 HEL, mostly built in Greece"
+      },
+      {
+        "country": "Finland",
+        "count": "100",
+        "note": "Ex-Dutch tanks, delivered 2015–2019"
+      },
+      {
+        "country": "Portugal",
+        "count": "34",
+        "note": "Ex-Dutch tanks"
+      },
+      {
+        "country": "Ukraine",
+        "count": "21",
+        "note": "Donated from 2023; some lost in combat"
+      },
+      {
+        "country": "Canada",
+        "count": "20",
+        "note": "Leopard 2A6M CAN"
+      },
+      {
+        "country": "Netherlands",
+        "count": "18",
+        "note": "Leased from Germany"
+      }
+    ]
   }
 }

@@ -1,0 +1,20 @@
+{
+  "name": "Leopard 2",
+  "country": "Germany",
+  "flag": "modernmbt/flags/germanyround",
+  "heroImage": "modernmbt/cards/leopard-2a6",
+  "firstService": 1979,
+  "maker": "Krauss-Maffei Wegmann, now KNDS Deutschland",
+  "summary": "Germany's main battle tank since 1979 and the most widely used Western tank in Europe. Every variant on this page shares the same hull, crew layout and 1,500 PS diesel power pack.",
+  "description": [
+    "The Leopard 2 was developed by Krauss-Maffei for the West German Army in the 1970s and entered service in 1979. It combines a 120 mm Rheinmetall smoothbore gun with multilayer composite armour and a powerful diesel engine, which made it one of the fastest main battle tanks of its generation.",
+    "After the Cold War, Germany and the Netherlands sold large numbers of surplus tanks to armies across Europe and beyond. Each user has since upgraded them in its own way, so the family now ranges from rebuilt 2A4s to the brand-new 2A8 with an active protection system. The variants below run from the oldest to the newest."
+  ],
+  "notes": "Armour and penetration figures for modern tanks are classified. The values here are published estimates and are meant for comparison only. Fleet sizes change as tanks are upgraded, donated or lost, so treat them as approximate.",
+  "sources": [
+    { "label": "Leopard 2 – Wikipedia (technical data, variants and operators)", "url": "https://en.wikipedia.org/wiki/Leopard_2" },
+    { "label": "Stridsvagn 122 – Wikipedia", "url": "https://en.wikipedia.org/wiki/Stridsvagn_122" },
+    { "label": "Roketsan delivered the first modernised Leopard 2A4 T1 tanks – Otonom Haber", "url": "https://en.otonomhaber.com/2021/02/roketsan-delivered-the-first-modernized-leopard-2a4-t1-tanks-to-tskya/" },
+    { "label": "First upgraded Turkish Leopard with APS to be delivered this year – Shephard", "url": "https://www.shephardmedia.com/news/landwarfareintl/first-upgraded-turkish-leopard-with-aps-to-be-delivered-this-year/" }
+  ]
+}

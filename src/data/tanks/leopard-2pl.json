@@ -6,5 +6,32 @@
   "cardImage": "modernmbt/cards/leopard2pl",
   "order": 36,
   "introduced": 2020,
-  "summary": "Poland's Leopard 2A4 tanks rebuilt by Bumar-Łabędy with Rheinmetall, with add-on armour on the turret, a gun modified for newer ammunition, electric turret drives and Polish KLW-1 Asteria thermal sights. The first tanks were handed over in 2020."
+  "summary": "Poland's Leopard 2A4 tanks rebuilt by Bumar-Łabędy with Rheinmetall, with add-on armour on the turret, a gun modified for newer ammunition, electric turret drives and Polish KLW-1 Asteria thermal sights. The first tanks were handed over in 2020.",
+  "family": "leopard-2",
+  "profile": {
+    "description": "Poland had its Leopard 2A4s rebuilt by Bumar-Łabędy together with Rheinmetall. The 2PL adds armour modules to the turret, replaces the hydraulic turret drives with electric ones, fits Polish KLW-1 Asteria thermal sights and an auxiliary power unit, and modifies the gun to fire the newer DM63 and programmable DM11 rounds. The first upgraded tanks arrived in June 2020.",
+    "gun": "Rheinmetall Rh-120 L/44 120 mm smoothbore gun, 42 rounds, modified for newer ammunition",
+    "ammunition": [
+      "APFSDS kinetic rounds: DM63",
+      "DM11 programmable high-explosive round",
+      "DM12 HEAT-MP multi-purpose round"
+    ],
+    "penetration": "Not published. The DM63 round from the L/44 gun is estimated to go somewhat beyond the 560 mm of the older DM43.",
+    "secondary": [
+      "7.62 mm coaxial machine gun",
+      "7.62 mm machine gun at the loader’s hatch",
+      "Smoke grenade launchers"
+    ],
+    "armour": "Leopard 2A4 base armour, estimated at 590–690 mm RHA-equivalent on the turret front and about 600 mm on the hull front against kinetic rounds. Add-on ballistic modules on the turret and a spall liner improve it further; no figures have been published.",
+    "engine": "MTU MB 873 Ka-501 V12 twin-turbo diesel, 1,500 PS (1,100 kW); top speed about 68 km/h; plus an auxiliary power unit",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "in-service",
+    "operators": [
+      {
+        "country": "Poland",
+        "count": "About 82",
+        "note": "Upgrade of 142 Leopard 2A4s still under way"
+      }
+    ]
+  }
 }

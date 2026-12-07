@@ -6,5 +6,32 @@
   "cardImage": "modernmbt/cards/strv123",
   "order": 28,
   "introduced": 2026,
-  "summary": "Sweden's version of the Leopard 2A8, ordered in 2024 alongside a German purchase. It joins the upgraded Strv 122 fleet as the Swedish Army's newest tank."
+  "summary": "Sweden's version of the Leopard 2A8, ordered in 2024 alongside a German purchase. It joins the upgraded Strv 122 fleet as the Swedish Army's newest tank.",
+  "family": "leopard-2",
+  "profile": {
+    "description": "The Strv 123 is Sweden’s version of the Leopard 2A8. Sweden decided on 44 new tanks in January 2024 and signed the contract in January 2025, together with an upgrade of its older Strv 122s, which become the Strv 123A. Both get the longer L/55A1 gun, new optics and NATO-compatible electronics.",
+    "gun": "Rheinmetall Rh-120 L/55A1 120 mm smoothbore gun",
+    "ammunition": [
+      "APFSDS kinetic rounds: DM53, DM63",
+      "DM12 HEAT-MP multi-purpose round",
+      "DM11 programmable high-explosive round (upgraded tanks)"
+    ],
+    "penetration": "Not published. Expected to match the Leopard 2A8.",
+    "secondary": [
+      "7.62 mm coaxial machine gun",
+      "Remote weapon station",
+      "Smoke grenade launchers"
+    ],
+    "armour": "Leopard 2A8 armour with the Trophy active protection system and Swedish subsystems. No figures have been published.",
+    "engine": "MTU MB 873 Ka-501 V12 twin-turbo diesel, 1,500 PS (1,100 kW); top speed about 68 km/h",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "on-order",
+    "operators": [
+      {
+        "country": "Sweden",
+        "count": "44 ordered",
+        "note": "Deliveries 2028–2031"
+      }
+    ]
+  }
 }

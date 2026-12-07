@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import Img from './Img.jsx';
 import images from '../data/images.json';
-import { getTankType, hasProfile, typeOf } from '../lib/content.js';
+import { getTankType, hasProfile, profileUrl, typeOf } from '../lib/content.js';
 
 export default function TankCard({ tank }) {
   const { id, name, country, summary, cardImage, flag, introduced } = tank;
@@ -33,7 +33,7 @@ export default function TankCard({ tank }) {
           {introduced && <span className="origin__year">Introduced {introduced}</span>}
         </p>
         {/* h4: the cards sit under the period headings (h3) on the home page. */}
-        <h4 className="card__title">{linked ? <Link to={`/tanks/${id}/`}>{name}</Link> : name}</h4>
+        <h4 className="card__title">{linked ? <Link to={profileUrl(tank)}>{name}</Link> : name}</h4>
         <p className="card__summary">{summary}</p>
         {linked ? (
           <span className="card__more" aria-hidden="true">

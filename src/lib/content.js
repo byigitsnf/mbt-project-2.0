@@ -40,10 +40,28 @@ export const typeOf = (tank) => tank.type ?? 'mbt';
 /** The class with this id, or main battle tanks for an unknown or missing id. */
 export const getTankType = (id) => TANK_TYPES.find((t) => t.id === id) ?? TANK_TYPES[0];
 
-/** A tank has a full profile page when it has content blocks. */
-export const hasProfile = (tank) => Boolean(tank.blocks?.length);
+/**
+ * Tank families (src/data/families/*.json). A family page shows every variant whose `family`
+ * field names it, oldest first, each in its own section with the tank's id as the anchor.
+ */
+const familyModules = import.meta.glob('../data/families/*.json', { eager: true, import: 'default' });
+
+/** A tank has a profile when it belongs to a family and has profile data. */
+export const hasProfile = (tank) => Boolean(tank.family && tank.profile);
 
 export const profiles = tanks.filter(hasProfile);
+
+/** Link to a tank's section on its family page. */
+export const profileUrl = (tank) => `/tanks/${tank.family}/#${tank.id}`;
+
+export function getFamily(id) {
+  const data = familyModules[`../data/families/${id}.json`];
+  if (!data) return null;
+  const members = profiles
+    .filter((t) => t.family === id)
+    .sort((a, b) => a.introduced - b.introduced || a.order - b.order);
+  return { id, ...data, members };
+}
 
 /**
  * Periods the home page groups the tanks into, by the year each tank was introduced

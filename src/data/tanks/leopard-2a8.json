@@ -6,5 +6,55 @@
   "cardImage": "modernmbt/cards/leopard-2a8",
   "order": 27,
   "introduced": 2025,
-  "summary": "The newest production Leopard 2, ordered by Germany and several other European armies from 2023. It adds the Trophy active protection system, stronger mine protection and digital crew stations."
+  "summary": "The newest production Leopard 2, ordered by Germany and several other European armies from 2023. It adds the Trophy active protection system, stronger mine protection and digital crew stations.",
+  "family": "leopard-2",
+  "profile": {
+    "description": "The 2A8 is the newest production Leopard 2, based on the 2A7HU. It is the first version built with the Trophy active protection system from the start, and it adds stronger mine protection, an all-round camera system with sensor fusion and digital crew stations. Germany ordered it in 2023 to replace the 2A6s given to Ukraine, and several European armies have followed.",
+    "gun": "Rheinmetall Rh-120 L/55A1 120 mm smoothbore gun, strengthened for higher-pressure rounds",
+    "ammunition": [
+      "APFSDS kinetic rounds: DM53, DM63",
+      "DM12 HEAT-MP multi-purpose round",
+      "DM11 programmable high-explosive round (upgraded tanks)"
+    ],
+    "penetration": "Not published. Expected to exceed the 2A6 with the latest APFSDS rounds.",
+    "secondary": [
+      "7.62 mm coaxial machine gun",
+      "Remote weapon station with a 7.62 mm or 12.7 mm machine gun",
+      "Smoke grenade launchers"
+    ],
+    "armour": "Latest-generation Leopard 2A7 passive armour with stronger protection against mines, plus the Trophy hard-kill active protection system against anti-tank rockets and missiles. No figures have been published.",
+    "engine": "MTU MB 873 Ka-501 V12 twin-turbo diesel, 1,500 PS (1,100 kW); top speed about 68 km/h",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "on-order",
+    "operators": [
+      {
+        "country": "Germany",
+        "count": "123 ordered",
+        "note": "Deliveries 2027–2030"
+      },
+      {
+        "country": "Norway",
+        "count": "54 ordered",
+        "note": "Leopard 2A8 NOR, option for 18 more"
+      },
+      {
+        "country": "Netherlands",
+        "count": "46 ordered",
+        "note": "Option for 6 more"
+      },
+      {
+        "country": "Croatia",
+        "count": "44 ordered"
+      },
+      {
+        "country": "Lithuania",
+        "count": "44 ordered"
+      },
+      {
+        "country": "Czech Republic",
+        "count": "42 ordered",
+        "note": "Option for 14 more; deliveries from 2028"
+      }
+    ]
+  }
 }

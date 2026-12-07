@@ -6,5 +6,49 @@
   "cardImage": "modernmbt/cards/m1a2-sep-v3",
   "order": 29,
   "introduced": 2020,
-  "summary": "An Abrams upgrade with more electrical power, an ammunition data link for programmable rounds, improved armour and counter-IED equipment. It reached US Army units in 2020."
+  "summary": "An Abrams upgrade with more electrical power, an ammunition data link for programmable rounds, improved armour and counter-IED equipment. It reached US Army units in 2020.",
+  "family": "m1-abrams",
+  "profile": {
+    "description": "SEP v3 (also called M1A2C) fixes the power and weight problems of earlier versions. It adds a generator under the armour so the electronics can run with the turbine off, an ammunition data link to program the newest rounds, a counter-IED jammer, better armour on the turret and hull, and LED displays. It reached US Army units in 2020 and is also bought by Poland, Australia and Romania. The Army has stopped further upgrades and is moving to the next-generation M1E3.",
+    "gun": "M256 120 mm L/44 smoothbore gun (Rheinmetall design built under licence), 42 rounds; ammunition data link for programmable rounds",
+    "ammunition": [
+      "APFSDS kinetic rounds: M829A3, M829A4 (depleted uranium)",
+      "XM1147 AMP advanced multi-purpose round (replaces HEAT, canister and obstacle rounds)",
+      "M830A1 MPAT multi-purpose round",
+      "M1028 canister round against infantry"
+    ],
+    "penetration": "About 750 mm of steel armour (RHA) at 2,000 m with the M829A3 round; the newer M829A4 is believed to go further. Estimate, no official figure.",
+    "secondary": [
+      "12.7 mm M2HB machine gun in a CROWS remote weapon station",
+      "7.62 mm M240 coaxial machine gun",
+      "7.62 mm M240 machine gun at the loader’s hatch",
+      "Smoke grenade launchers"
+    ],
+    "armour": "New armour package on the turret and hull, with extra protection against roadside bombs under the hull. No reliable public figure, generally estimated above the SEP v2. Many US tanks carry the Trophy active protection system, which adds about 2.3 t.",
+    "engine": "Honeywell AGT1500 gas turbine, 1,500 hp (1,120 kW); top speed about 67 km/h (governed); under-armour auxiliary power unit; combat weight about 66–67 t",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "in-service",
+    "operators": [
+      {
+        "country": "United States",
+        "count": "Several hundred",
+        "note": "Production continues at a reduced rate until the M1E3"
+      },
+      {
+        "country": "Poland",
+        "count": "250",
+        "note": "Deliveries completed in 2026"
+      },
+      {
+        "country": "Australia",
+        "count": "75",
+        "note": "Delivered 2024–2025"
+      },
+      {
+        "country": "Romania",
+        "count": "54",
+        "note": "Ordered, deliveries from 2026"
+      }
+    ]
+  }
 }

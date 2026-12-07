@@ -6,5 +6,31 @@
   "cardImage": "modernmbt/cards/leopard-2a4t1",
   "order": 25,
   "introduced": 2020,
-  "summary": "Turkish Leopard 2A4 tanks fitted with Roketsan's T1 reactive-passive armour package after combat losses in northern Syria."
+  "summary": "Turkish Leopard 2A4 tanks fitted with Roketsan's T1 reactive-passive armour package after combat losses in northern Syria.",
+  "family": "leopard-2",
+  "profile": {
+    "description": "After Turkey lost several Leopard 2A4s to anti-tank missiles and car bombs in northern Syria in 2016–2017, Roketsan developed the T1 armour package for the fleet. It adds reactive-passive armour around the turret and hull front without changing the gun or engine. The first upgraded tanks were handed back to the Turkish Army in late 2020 and early 2021.",
+    "gun": "Rheinmetall Rh-120 L/44 120 mm smoothbore gun, 42 rounds",
+    "ammunition": [
+      "Standard NATO 120 mm APFSDS kinetic rounds",
+      "HEAT multi-purpose rounds"
+    ],
+    "penetration": "About 560 mm of steel armour (RHA) at 2,000 m with the DM43 round; newer rounds such as DM53 go further. Estimate, no official figure.",
+    "secondary": [
+      "7.62 mm MG3 coaxial machine gun",
+      "7.62 mm MG3 machine gun at the loader’s hatch",
+      "16 × 76 mm smoke grenade launchers"
+    ],
+    "armour": "Leopard 2A4 base armour, estimated at 590–690 mm RHA-equivalent on the turret front and about 600 mm on the hull front against kinetic rounds. Roketsan’s T1 reactive-passive modules are added on top; their protection level has not been published.",
+    "engine": "MTU MB 873 Ka-501 V12 twin-turbo diesel, 1,500 PS (1,100 kW); top speed about 68 km/h",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "in-service",
+    "operators": [
+      {
+        "country": "Turkey",
+        "count": "About 40",
+        "note": "First phase of the upgrade, delivered from late 2020"
+      }
+    ]
+  }
 }

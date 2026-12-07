@@ -6,5 +6,31 @@
   "cardImage": "modernmbt/cards/leopard2a4tm",
   "order": 38,
   "introduced": 2024,
-  "summary": "Turkey's programme to modernise its Leopard 2A4 fleet with Turkish fire control, sights and protection, including Aselsan's AKKOR active protection system. An initial 84 tanks are planned, with the rest of the fleet to follow."
+  "summary": "Turkey's programme to modernise its Leopard 2A4 fleet with Turkish fire control, sights and protection, including Aselsan's AKKOR active protection system. An initial 84 tanks are planned, with the rest of the fleet to follow.",
+  "family": "leopard-2",
+  "profile": {
+    "description": "The 2A4TM is Turkey’s second, broader upgrade of its Leopard 2A4 fleet, led by Aselsan. It brings Turkish fire control and sights, new protection and Aselsan’s AKKOR active protection system, which shoots down incoming anti-tank rockets and missiles. An initial batch of 84 tanks is planned, with the rest of the fleet to follow.",
+    "gun": "Rheinmetall Rh-120 L/44 120 mm smoothbore gun, 42 rounds",
+    "ammunition": [
+      "Standard NATO 120 mm APFSDS kinetic rounds",
+      "HEAT multi-purpose rounds"
+    ],
+    "penetration": "About 560 mm of steel armour (RHA) at 2,000 m with the DM43 round; newer rounds such as DM53 go further. Estimate, no official figure.",
+    "secondary": [
+      "7.62 mm coaxial machine gun",
+      "Aselsan remote weapon station",
+      "Smoke grenade launchers"
+    ],
+    "armour": "Leopard 2A4 base armour, estimated at 590–690 mm RHA-equivalent on the turret front and about 600 mm on the hull front against kinetic rounds. New add-on armour and the AKKOR hard-kill active protection system are added; no figures have been published.",
+    "engine": "MTU MB 873 Ka-501 V12 twin-turbo diesel, 1,500 PS (1,100 kW); top speed about 68 km/h",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "upgrading",
+    "operators": [
+      {
+        "country": "Turkey",
+        "count": "84 planned",
+        "note": "First batch of the modernisation; deliveries starting"
+      }
+    ]
+  }
 }

@@ -6,5 +6,52 @@
   "cardImage": "modernmbt/cards/leopard-2a7",
   "order": 26,
   "introduced": 2014,
-  "summary": "A Leopard 2A6 upgraded for both conventional and urban combat, with extra protection against mines and roadside bombs, a remote weapon station and the ability to fire programmable high-explosive rounds."
+  "summary": "A Leopard 2A6 upgraded for both conventional and urban combat, with extra protection against mines and roadside bombs, a remote weapon station and the ability to fire programmable high-explosive rounds.",
+  "family": "leopard-2",
+  "profile": {
+    "description": "The 2A7 prepares the Leopard 2 for both open battle and city fighting. It adds belly armour against mines and roadside bombs, mounting points for extra armour packages, an auxiliary power unit, air conditioning and a digital battle management system, and its gun can fire programmable high-explosive rounds. The first tank was handed over to the German Army in December 2014; KNDS also sells the 2A7+ export version with a remote weapon station.",
+    "gun": "Rheinmetall Rh-120 L/55 120 mm smoothbore gun, longer barrel for higher muzzle velocity; the 2A7V’s hardened barrel fires newer long-range rounds",
+    "ammunition": [
+      "APFSDS kinetic rounds: DM53, DM63",
+      "DM12 HEAT-MP multi-purpose round",
+      "DM11 programmable high-explosive round (upgraded tanks)"
+    ],
+    "penetration": "Up to about 750 mm of steel armour (RHA) at 2,000 m with the DM53 round. Estimate, no official figure.",
+    "secondary": [
+      "7.62 mm coaxial machine gun",
+      "Roof machine gun or FLW 200 remote weapon station (2A7+ and 2A7HU)",
+      "Smoke grenade launchers"
+    ],
+    "armour": "Leopard 2A6 armour with a new generation of passive armour, belly armour against mines and roadside bombs, and adaptors for add-on modules. The 2A7V adds an extra module on the hull front.",
+    "engine": "MTU MB 873 Ka-501 V12 twin-turbo diesel, 1,500 PS (1,100 kW); top speed about 68 km/h; the 2A7V has an improved drive train for the extra weight",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "in-service",
+    "operators": [
+      {
+        "country": "Germany",
+        "count": "105",
+        "note": "104 Leopard 2A7V and one 2A7A1, with 16 more on order"
+      },
+      {
+        "country": "Qatar",
+        "count": "62",
+        "note": "Leopard 2A7+, delivered 2014–2018"
+      },
+      {
+        "country": "Denmark",
+        "count": "44",
+        "note": "Leopard 2A7DK, upgraded from 2A5DK"
+      },
+      {
+        "country": "Hungary",
+        "count": "44",
+        "note": "Leopard 2A7HU"
+      },
+      {
+        "country": "Singapore",
+        "count": "45",
+        "note": "Reported by SIPRI, not officially confirmed"
+      }
+    ]
+  }
 }

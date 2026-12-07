@@ -12,5 +12,39 @@
     "license": "CC BY 3.0 PL",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Szkolenie_na_czo%C5%82gach_M1A2sepV2_Abrams.jpg"
+  },
+  "family": "m1-abrams",
+  "profile": {
+    "description": "SEP v2 updated the electronics again with colour displays, improved sights for the commander and gunner, a new auxiliary power unit and the CROWS remote weapon station, so the commander can fire the heavy machine gun from inside the turret. Fielded from 2008, it became the backbone of the US Army tank fleet in the 2010s. Taiwan’s new M1A2T is based on this version.",
+    "gun": "M256 120 mm L/44 smoothbore gun (Rheinmetall design built under licence), 42 rounds",
+    "ammunition": [
+      "APFSDS kinetic rounds: M829A3, M829A4 (depleted uranium)",
+      "M830A1 MPAT multi-purpose round",
+      "M1028 canister round against infantry",
+      "M908 obstacle-reduction round"
+    ],
+    "penetration": "About 750 mm of steel armour (RHA) at 2,000 m with the M829A3 round. Estimate, no official figure.",
+    "secondary": [
+      "12.7 mm M2HB machine gun in a CROWS remote weapon station",
+      "7.62 mm M240 coaxial machine gun",
+      "7.62 mm M240 machine gun at the loader’s hatch",
+      "Smoke grenade launchers"
+    ],
+    "armour": "SEP armour with further upgrades to the turret and hull. Estimated at about 940–960 mm RHA-equivalent on the turret front against kinetic rounds. TUSK kits add reactive armour on the sides and a shield for the loader.",
+    "engine": "Honeywell AGT1500 gas turbine, 1,500 hp (1,120 kW); top speed about 67 km/h (governed); combat weight about 63–64 t",
+    "crew": "4: commander, gunner, loader and driver",
+    "status": "upgrading",
+    "operators": [
+      {
+        "country": "United States",
+        "count": "Several hundred",
+        "note": "Being rebuilt as SEP v3; exact number not published"
+      },
+      {
+        "country": "Taiwan",
+        "count": "108",
+        "note": "M1A2T, delivered 2024–2026"
+      }
+    ]
   }
 }

@@ -499,3 +499,149 @@
 .era-callout > * + * {
   margin-top: 12px;
 }
+
+/* ------------------------------------------------------------ tank family page */
+.family-meta {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.family-note {
+  padding: 14px 18px;
+  border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  background: var(--accent-soft);
+  font-size: 0.95rem;
+}
+.prose .variant {
+  margin-top: 3.5em;
+}
+.prose .variant > * + * {
+  margin-top: 1em;
+}
+.prose .variant__title {
+  margin-top: 0;
+  font-size: clamp(1.8rem, 2.4vw + 1rem, 2.5rem);
+}
+.variant__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+.variant__meta .origin {
+  font-size: inherit;
+}
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  font-size: 0.82rem;
+}
+.status-badge::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.status-badge--ok {
+  color: var(--accent);
+}
+.status-badge--pending {
+  color: var(--muted);
+  border-style: dashed;
+}
+.status-badge--off {
+  color: var(--muted);
+}
+.prose .variant__photo {
+  margin-block: 1.5em;
+}
+.prose .variant__photo img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.prose .variant h3 {
+  margin-top: 1.6em;
+}
+
+.spec-list {
+  display: grid;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+}
+.spec-list__row {
+  display: grid;
+  gap: 4px 24px;
+  padding: 14px 18px;
+}
+.spec-list__row + .spec-list__row {
+  border-top: 1px solid var(--border);
+}
+@media (min-width: 640px) {
+  .spec-list__row {
+    grid-template-columns: 11rem minmax(0, 1fr);
+  }
+}
+.spec-list dt {
+  font-family: var(--font-display);
+  font-weight: 650;
+  color: var(--accent-strong);
+}
+.spec-list dd {
+  margin: 0;
+}
+.prose .spec-list ul {
+  padding-left: 1.1em;
+}
+.prose .spec-list li + li {
+  margin-top: 0.15em;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.operators {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.operators th,
+.operators td {
+  padding: 10px 14px;
+  text-align: left;
+  vertical-align: top;
+}
+.operators thead th {
+  background: var(--surface-2);
+  font-family: var(--font-display);
+  font-weight: 650;
+}
+.operators tbody tr + tr {
+  border-top: 1px solid var(--border);
+}
+.operators tbody th {
+  font-weight: 600;
+  white-space: nowrap;
+}
+.operators td:nth-child(2) {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.operators td:last-child {
+  color: var(--muted);
+}
+.family-sources {
+  font-size: 0.95rem;
+}
